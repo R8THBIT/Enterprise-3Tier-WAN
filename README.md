@@ -2,9 +2,10 @@
 
 A Cisco Packet Tracer project that designs and simulates a **three-tier campus network** for the XYZ Accounting Firm headquarters, connected to **two remote branches** over a routed serial WAN running **single-area OSPF**.
 
-> **Course:** CCNA 313 – Scaling Networks<br>
-> **Network Design Proposal 3** · Eastern Visayas State University, College of Engineering, IT Department<br>
-> **Author:** Ruby A. Recto (BSIT 3F) · **Instructor:** Jude Allan A. Urmeneta · December 2025
+CCNA 313 - Scaling Networks <br>
+Eastern Visayas State University, College of Engineering, IT Department <br>
+Ruby A. Recto <br>
+December 2025
 
 ![Network topology](docs/topology.png)
 
@@ -203,17 +204,6 @@ Requests from other subnets reach the server through `ip helper-address 192.168.
 | Admin Room | 1× PC-PT (Admin) |
 | Branch 1 | 1× Router 2911 (B1Rtr) · 1× Switch 2960-24TT (B1Sw) · 2× PC-PT (B1-Staff1, B1-Staff2) |
 | Branch 2 | 1× Router 2911 (B2Rtr) · 1× Switch 2960-24TT (B2Sw) · 2× PC-PT (B2-Staff1, B2-Staff2) |
-
-## Repository Structure
-
-```
-.
-├── README.md
-├── Recto_Proposal3_XYZAccountingFirm.pkt   # Cisco Packet Tracer file
-├── Proposal3.docx                          # Full written design proposal
-└── docs/
-    └── topology.png                        # Topology / floor plan screenshot
-```
 
 ## How to Open and Test
 
